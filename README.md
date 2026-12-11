@@ -38,7 +38,7 @@ Disclaimer: All financial figures provided herein are purely hypothetical, estim
 
 ### 🔒 Official Protection & Copyright Warning
 
-============================================================================
+=========
 COPYRIGHT (C) 2026 MOHAMED TALAL KADRI. ALL RIGHTS RESERVED.
 ============================================================================
 
