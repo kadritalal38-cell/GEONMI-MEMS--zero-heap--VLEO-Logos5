@@ -64,6 +64,6 @@ For technical integration reviews, commercial licensing schedules, or strategic 
 
 ---
 ### Developer & Sole Owner:** Mohamed Talal Kadri  
-*Architected under strict DO-178C Level A and ISO 2626 ASIL D Equivalent Conceptual Standards.*-Logos-5
+Architected under strict DO-178C Level A and ISO 26262 ASIL D Equivalent Conceptual Standards.*-Logos-5
 ---
 Official Protection & Copyright Warning Mohamed Talal Kadri. 
