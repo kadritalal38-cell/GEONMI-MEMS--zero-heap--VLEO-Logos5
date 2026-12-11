@@ -63,7 +63,7 @@ For technical integration reviews, commercial licensing schedules, or strategic 
 * **Direct Engineering & Operations:** talal.works38@gmail.com
 
 ---
-###Developer & Sole Owner:** Mohamed Talal Kadri  
+### Developer & Sole Owner:** Mohamed Talal Kadri  
 *Architected under strict DO-178C Level A and ISO 2626 ASIL D Equivalent Conceptual Standards.*-Logos-5
 ---
 Official Protection & Copyright Warning Mohamed Talal Kadri. 
