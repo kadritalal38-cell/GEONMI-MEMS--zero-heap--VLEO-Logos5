@@ -1,4 +1,4 @@
-GEONMI-MEMS-Logos-5 VLEO: Proprietary Platform Adaptive Core
+# GEONMI-MEMS-Logos-5 VLEO: Proprietary Platform Adaptive Core
 **Advanced C++17 Deterministic Flight Software Framework for Commercial Satellite Longevity**
 
 ![Satellite-Internet](https://shields.io)
@@ -36,7 +36,7 @@ Disclaimer: All financial figures provided herein are purely hypothetical, estim
 
 ---
 
-## 🔒 Official Protection & Copyright Warning
+### 🔒 Official Protection & Copyright Warning
 
 ============================================================================
 COPYRIGHT (C) 2026 MOHAMED TALAL KADRI. ALL RIGHTS RESERVED.
