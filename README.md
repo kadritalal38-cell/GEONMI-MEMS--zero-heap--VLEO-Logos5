@@ -69,24 +69,14 @@ The global commercial architecture operates as a decoupled, modular suite to ens
 
 ---
 
-## 💼 Commercial Licensing & Acquisition Inquiries
-This proprietary technology framework is available for commercial licensing, strategic partnerships, technology transfer, or full IP acquisition by qualified aerospace entities, satellite manufacturers, and commercial space operators. 
+### ⚖️ Independent Ownership, Civil Use, Confidentiality, and Intellectual Property Notice
 
-For technical integration reviews, commercial licensing schedules, or strategic acquisition proposals, please contact the sole developer and owner directly via official channels:
+This project is an independent, individual initiative created solely by its author. It is not affiliated with, nor does it receive funding or support from, any company, government entity, or organization.
 
-* **Primary Corporate Review:** Kadritalal38@gmail.com
-* **Direct Engineering & Operations:** talal.works38@gmail.com
+The software and its core designs are intended solely for peaceful, civil, and commercial use in space, and not for any military or defense purposes.
 
----
-### Developer & Sole Owner:** Mohamed Talal Kadri  
- ### Architected under strict DO-178C Level A and ISO 26262 ASIL D Equivalent Conceptual Standards-Logos-5
----
-### ⚖️ Independent Ownership, Civilian Use & Intellectual Property Notice
+To protect trade secrets, the primary source repository remains highly confidential. Access to it for technical evaluation, licensing, or commercial partnerships is granted only under a formal non-disclosure agreement.
 
-This project is an **independent, individual engineering initiative** developed solely by its creator, and is **not affiliated with, funded by, or endorsed by any corporation, government agency, or external institution**. 
+For technical inquiries and commercial partnerships, please contact us via email at: Kadritalal38@gmail.com
 
-Furthermore, this framework and its underlying architectural concepts are strictly designated for **peaceful, civilian, and commercial space applications only**, with **no military or defense intent whatsoever**.
-
-**© 2026 Mohamed Talal Kadri. All Rights Reserved.**  
-All intellectual property rights, proprietary algorithms, and architectural designs remain the exclusive property of the sole owner, **Mohamed Talal Kadri**.
-
+All rights reserved to Mohammad Talal Kadri © 2026. All intellectual property rights, algorithms, and system designs are exclusively owned by Mohammad Talal Kadri.
