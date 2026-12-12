@@ -36,7 +36,9 @@ To validate architectural integrity while preserving strict intellectual propert
 
 <img width="720" height="1220" alt="IMG-20261212-WA0011" src="https://github.com/user-attachments/assets/c4e512bb-16b9-4c2e-9b4d-b720197abec9" />
 ---
-## Overview
+
+
+### Overview
 **GEONMI-VLEO** is a highly proprietary, zero-heap, deterministic C++17 software framework architected to optimize operational endurance and mitigate systemic degradation factors inherent to commercial space assets. By integrating high-reliability real-time embedded architectures with robust supervisory safety logic, this framework enables deployed space assets to achieve autonomous structural passivation and continuous environmental adaptation, significantly extending commercial mission lifespans beyond conventional orbital limits.
 
 ---
