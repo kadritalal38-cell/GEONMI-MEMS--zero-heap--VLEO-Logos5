@@ -79,4 +79,12 @@ For technical integration reviews, commercial licensing schedules, or strategic 
 ### Developer & Sole Owner:** Mohamed Talal Kadri  
  ### Architected under strict DO-178C Level A and ISO 26262 ASIL D Equivalent Conceptual Standards-Logos-5
 ---
-Official Protection & Copyright Warning Mohamed Talal Kadri. 
+### ⚖️ Independent Ownership, Civilian Use & Intellectual Property Notice
+
+This project is an **independent, individual engineering initiative** developed solely by its creator, and is **not affiliated with, funded by, or endorsed by any corporation, government agency, or external institution**. 
+
+Furthermore, this framework and its underlying architectural concepts are strictly designated for **peaceful, civilian, and commercial space applications only**, with **no military or defense intent whatsoever**.
+
+**© 2026 Mohamed Talal Kadri. All Rights Reserved.**  
+All intellectual property rights, proprietary algorithms, and architectural designs remain the exclusive property of the sole owner, **Mohamed Talal Kadri**.
+
