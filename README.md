@@ -33,6 +33,10 @@ Following the static architecture audit, the core engine underwent an **Active R
 
 ---
 
+<img width="720" height="1202" alt="Screenshot_٢٠٢٦١٢١٣-٠٣٣٥٢٤_Chrome" src="https://github.com/user-attachments/assets/95d8d9c6-304c-46a6-82d2-ae4a7c03ef8d" />
+
+
+---
 ## 🛡️ Automated SIL Verification & Deterministic Core Audit
 
 To validate architectural integrity while preserving strict intellectual property confidentiality, the proprietary physics equilibrium core undergoes automated **Software-In-the-Loop (SIL) Build & Static Memory Verification** within an isolated CI/CD pipeline.
