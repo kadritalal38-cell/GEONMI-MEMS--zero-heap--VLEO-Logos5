@@ -17,7 +17,7 @@
 ![Export-Available](https://shields.io)
 ![B2B-Orders](https://shields.io)
 ---
-### 🚀 Real-Time 500Hz SIL & Hardware-Mock Verification ( Report ID: GEONMI-VLEO-40 )
+## Real-Time 500Hz SIL & Hardware-Mock Verification ( Report ID: GEONMI-VLEO-40 )
 
 Following the static architecture audit, the core engine underwent an **Active Real-Time Software-In-the-Loop (SIL) & Hardware-Policy Simulation** at a deterministic **500Hz** flight control frequency (`DO-178C` / `Zero-Heap` C++17).
 
@@ -37,7 +37,7 @@ Following the static architecture audit, the core engine underwent an **Active R
 
 
 ---
-## 🛡️ Automated SIL Verification & Deterministic Core Audit
+## Automated SIL Verification & Deterministic Core Audit
 
 To validate architectural integrity while preserving strict intellectual property confidentiality, the proprietary physics equilibrium core undergoes automated **Software-In-the-Loop (SIL) Build & Static Memory Verification** within an isolated CI/CD pipeline.
 
