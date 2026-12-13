@@ -29,7 +29,9 @@ Following the static architecture audit, the core engine underwent an **Active R
 
 ---
 
+<img width="720" height="1123" alt="Screenshot_٢٠٢٦١٢١٣-٠٣٣٤٣٦_Chrome" src="https://github.com/user-attachments/assets/10e8bebf-ef5a-4c91-93cc-2fb5c33ce8d2" />
 
+---
 
 ## 🛡️ Automated SIL Verification & Deterministic Core Audit
 
