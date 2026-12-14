@@ -1,6 +1,7 @@
 # GEONMI-MEMS-Logos-5 VLEO: Proprietary Platform Adaptive Core
 
-div align="center">
+<div align="center">
+
 ![Language](https://shields.io)
 ![Memory](https://shields.io)
 ![Compliance](https://shields.io)
@@ -8,7 +9,10 @@ div align="center">
 ![Domain](https://shields.io)
 ![Verification](https://shields.io)
 ![Use](https://shields.io)
+
 </div>
+
+
 
  ### Advanced C++17 Deterministic Flight Software Framework for Commercial Satellite Longevity
 
