@@ -17,23 +17,28 @@
 ![Export-Available](https://shields.io)
 ![B2B-Orders](https://shields.io)
 ---
-## Real-Time 500Hz SIL & Hardware-Mock Verification ( Report ID: GEONMI-VLEO-40 )
+## Automated 500Hz SIL Verification & Physical Endurance Audits
 
-Following the static architecture audit, the core engine underwent an **Active Real-Time Software-In-the-Loop (SIL) & Hardware-Policy Simulation** at a deterministic **500Hz** flight control frequency (`DO-178C` / `Zero-Heap` C++17).
+### 1. Multi-Mass Physical Endurance & ATOX Audit (`Report ID: GEONMI-VLEO-PHYS-43`)
+* **SIL Scope:** 500Hz deterministic execution across **15 kg (MicroSat)**, **50 kg (SmallSat)**, and **250 kg (MiniSat)** mass profiles over **50,000 continuous steps** under escalating Atomic Oxygen (ATOX) flux (peak `101.00`).
+* **Footprint:** **3,490 Bytes** (`Text: 3490 B | Data: 620 B | BSS: 12 B`), Zero-Heap C++17 (DO-178C).
+* **Result:** **GENUINE PASS** across all mass classes with verified structural integrity (**63.28%** for 15 kg, **72.46%** for 50 kg, **81.64%** for 250 kg) and deterministic bus actuation (`30,499` active writes).
+---
 
-- **Deterministic 500Hz Execution & Fault-Trap Response:** Verified across **5,060 continuous real-time execution cycles** under simulated Very Low Earth Orbit (VLEO) environmental vectors, including Atomic Oxygen (ATOX) flux and electrostatic surge injection (`75V` exceeding nominal thresholds).
-- **Verified Hardware Actuation (`Writes: 60 | HC: 0x3`):** Confirmed zero spurious bus writes during nominal orbital flight and deterministic hardware-register actuation (`0x3`) on the Honeycomb-ESD protection channel during sustained electrostatic surges, while maintaining complete isolation of thermal (`TH`) and main bus (`BUS`) registers.
-- **Full-Logic Active Footprint:** With full real-time execution logic, chemical degradation tracking, and state-machine transitions compiled and active, the binary maintains an ultra-compact footprint of **1,899 Bytes** (`Text: 1899 B | Data: 612 B | BSS: 12 B`) with **0 dynamic heap allocations**.
-
-**Official Real-Time SIL Verification Certificate:**
+<img width="720" height="1340" alt="Screenshot_٢٠٢٦١٢١٤-٠٤٠٣١٤_Chrome" src="https://github.com/user-attachments/assets/097b9181-5b03-438c-b3bd-f6c350f20c7a" />
 
 ---
 
-<img width="720" height="1123" alt="Screenshot_٢٠٢٦١٢١٣-٠٣٣٤٣٦_Chrome" src="https://github.com/user-attachments/assets/10e8bebf-ef5a-4c91-93cc-2fb5c33ce8d2" />
-
+### 2. Core Behavioral & Fault-Recovery Audit (`Report ID: GEONMI-VLEO-PHYS-45`)
+* **SIL Scope:** Direct behavioral verification of state-machine transitions, Cerium depletion tracking, and hardware-register isolation against `GeonmiVleoRecoveryCore.hpp`.
+* **Footprint:** **4,240 Bytes** (`Text: 4240 B | Data: 620 B | BSS: 20 B`), Zero-Heap C++17 (DO-178C).
+* **Scenario Execution:**
+  * **AO & ESD Escalation:** Transitions to `AtmosphericAdaptation`; executes `30,499` targeted writes to Honeycomb-ESD (`HC:30499`) with complete isolation of Thermal (`TH:0`) and Bus (`BS:0`).
+  * **Negative GyroZ (`-4.5`):** Maintains `AtmosphericAdaptation` with `0` spurious hardware writes.
+  * **High AO Flux (`1e14`):** Tracks full Cerium depletion (`0.0000 um`) and triggers `InitiateDescent` with balanced `HC` (`9992`) and `TH` (`9991`) actuation.
+  * **Latched Failure (`r:3`):** Enforces deterministic fail-safe latching into `InitiateDescent`, isolating actuation strictly to the main Bus (`BS:1301`).
 ---
-
-<img width="720" height="1202" alt="Screenshot_٢٠٢٦١٢١٣-٠٣٣٥٢٤_Chrome" src="https://github.com/user-attachments/assets/95d8d9c6-304c-46a6-82d2-ae4a7c03ef8d" />
+<img width="720" height="1281" alt="Screenshot_٢٠٢٦١٢١٤-٠٣٥٩٤٨_Chrome" src="https://github.com/user-attachments/assets/ddad01c6-57ad-4aeb-a502-e43a10df184f" />
 
 
 ---
