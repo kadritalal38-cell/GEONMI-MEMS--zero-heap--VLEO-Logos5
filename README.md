@@ -9,7 +9,7 @@ div align="center">
 ![Verification](https://shields.io)
 ![Use](https://shields.io)
 </div>
-**Advanced C++17 Deterministic Flight Software Framework for Commercial Satellite Longevity**
+** Advanced C++17 Deterministic Flight Software Framework for Commercial Satellite Longevity**
 ---
 
 GEONMI-VLEO is a highly proprietary, zero-heap, deterministic C++17 software framework architected to optimize operational endurance and mitigate systemic degradation factors inherent to commercial space assets. By integrating high-reliability real-time embedded architectures with robust supervisory safety logic, this framework enables deployed space assets to achieve autonomous structural passivation and continuous environmental adaptation, significantly extending commercial mission lifespans beyond conventional orbital limits.
