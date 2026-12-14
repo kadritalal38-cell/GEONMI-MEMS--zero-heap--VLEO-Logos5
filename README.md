@@ -1,21 +1,19 @@
 # GEONMI-MEMS-Logos-5 VLEO: Proprietary Platform Adaptive Core
 **Advanced C++17 Deterministic Flight Software Framework for Commercial Satellite Longevity**
+---
+<div align="center">
 
-![Satellite-Internet](https://shields.io)
-![Satellite-Sales](https://shields.io)
-![Global-Logistics](https://shields.io)
+![Language](https://shields.io)
+![Memory](https://shields.io)
+![Compliance](https://shields.io)
+![Execution](https://shields.io)
+![Domain](https://shields.io)
+![Verification](https://shields.io)
+![Use](https://shields.io)
 
-![SpaceX-Starlink](https://shields.io)
-![Inmarsat-Partner](https://shields.io)
-![Thales-Alenia](https://shields.io)
-![Iridium-Connected](https://shields.io)
+</div>
 
-![Commercial-Space](https://shields.io)
-![Telecom-Solutions](https://shields.io)
-![VSAT-Systems](https://shields.io)
 
-![Export-Available](https://shields.io)
-![B2B-Orders](https://shields.io)
 ---
 ## Automated 500Hz SIL Verification & Physical Endurance Audits
 
