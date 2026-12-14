@@ -1,6 +1,7 @@
 # GEONMI-MEMS-Logos-5 VLEO: Proprietary Platform Adaptive Core
 
 div align="center">
+
 ![Language](https://shields.io)
 ![Memory](https://shields.io)
 ![Compliance](https://shields.io)
