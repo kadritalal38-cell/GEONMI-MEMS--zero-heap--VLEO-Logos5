@@ -12,7 +12,9 @@
 ![Use](https://shields.io)
 
 </div>
-
+---
+## Overview
+GEONMI-VLEO is a highly proprietary, zero-heap, deterministic C++17 software framework architected to optimize operational endurance and mitigate systemic degradation factors inherent to commercial space assets. By integrating high-reliability real-time embedded architectures with robust supervisory safety logic, this framework enables deployed space assets to achieve autonomous structural passivation and continuous environmental adaptation, significantly extending commercial mission lifespans beyond conventional orbital limits.
 
 ---
 ## Automated 500Hz SIL Verification & Physical Endurance Audits
@@ -23,7 +25,9 @@
 * **Result:** **GENUINE PASS** across all mass classes with verified structural integrity (**63.28%** for 15 kg, **72.46%** for 50 kg, **81.64%** for 250 kg) and deterministic bus actuation (`30,499` active writes).
 ---
 
+
 <img width="720" height="1340" alt="Screenshot_٢٠٢٦١٢١٤-٠٤٠٣١٤_Chrome" src="https://github.com/user-attachments/assets/097b9181-5b03-438c-b3bd-f6c350f20c7a" />
+
 
 ---
 
@@ -36,7 +40,10 @@
   * **High AO Flux (`1e14`):** Tracks full Cerium depletion (`0.0000 um`) and triggers `InitiateDescent` with balanced `HC` (`9992`) and `TH` (`9991`) actuation.
   * **Latched Failure (`r:3`):** Enforces deterministic fail-safe latching into `InitiateDescent`, isolating actuation strictly to the main Bus (`BS:1301`).
 ---
+
+
 <img width="720" height="1281" alt="Screenshot_٢٠٢٦١٢١٤-٠٣٥٩٤٨_Chrome" src="https://github.com/user-attachments/assets/ddad01c6-57ad-4aeb-a502-e43a10df184f" />
+
 
 
 ---
@@ -58,7 +65,10 @@ To validate architectural integrity while preserving strict intellectual propert
 <img width="720" height="1134" alt="IMG-20261212-WA0010" src="https://github.com/user-attachments/assets/7ae00152-17c8-407d-bfb5-c5b700213b8b" />
 ---
 
+
 <img width="720" height="1220" alt="IMG-20261212-WA0011" src="https://github.com/user-attachments/assets/c4e512bb-16b9-4c2e-9b4d-b720197abec9" />
+
+
 ---
 
 
