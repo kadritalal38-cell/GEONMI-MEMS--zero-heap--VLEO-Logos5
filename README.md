@@ -23,7 +23,19 @@ GEONMI-VLEO is a highly proprietary, zero-heap, deterministic C++17 software fra
 ---
 ## Automated 500Hz SIL Verification & Physical Endurance Audits
 
-### 1. Multi-Mass Physical Endurance & ATOX Audit (`Report ID: GEONMI-VLEO-PHYS-43`)
+### 1. Reverse & Adversarial Stress Audit ( Report ID: GEONMI-VLEO-REV-47 )
+
+- **SIL Scope:** Adversarial fuzzing and fault-injection stress audit executing **1,000,000 stochastic input cycles** alongside `NaN`/`±Infinity` sensor corruption and extreme physical boundary inversions (`-273.15 °C`, `-1e20` flux) under active `AddressSanitizer (ASan)` and `UndefinedBehaviorSanitizer (UBSan)`.
+- **Clean Footprint:** **4,391 Bytes** ( Text: 3775 B | Data: 608 B | BSS: 8 B ), Zero-Heap C++17 (`0` dynamic heap calls verified).
+- **Result:** **GENUINE PASS** — Survived all 1,000,000 adversarial cycles with zero crashes, zero undefined behavior, zero memory leaks, and preserved structural passivation integrity (`Cerium: 15.0000 um` across 752,747 deterministic hardware-register writes).
+-
+---
+
+<img width="720" height="1030" alt="Screenshot_٢٠٢٦١٢١٥-٢١٥٤٠٠_Chrome" src="https://github.com/user-attachments/assets/d90e5cb7-508d-4717-89de-9406e849c0a4" />
+
+---
+
+### 2. Multi-Mass Physical Endurance & ATOX Audit (`Report ID: GEONMI-VLEO-PHYS-43`)
 * **SIL Scope:** 500Hz deterministic execution across **15 kg (MicroSat)**, **50 kg (SmallSat)**, and **250 kg (MiniSat)** mass profiles over **50,000 continuous steps** under escalating Atomic Oxygen (ATOX) flux (peak `101.00`).
 * **Footprint:** **3,490 Bytes** (`Text: 3490 B | Data: 620 B | BSS: 12 B`), Zero-Heap C++17 (DO-178C).
 * **Result:** **GENUINE PASS** across all mass classes with verified structural integrity (**63.28%** for 15 kg, **72.46%** for 50 kg, **81.64%** for 250 kg) and deterministic bus actuation (`30,499` active writes).
@@ -35,7 +47,7 @@ GEONMI-VLEO is a highly proprietary, zero-heap, deterministic C++17 software fra
 
 ---
 
-### 2. Core Behavioral & Fault-Recovery Audit (`Report ID: GEONMI-VLEO-PHYS-45`)
+### 3. Core Behavioral & Fault-Recovery Audit (`Report ID: GEONMI-VLEO-PHYS-45`)
 * **SIL Scope:** Direct behavioral verification of state-machine transitions, Cerium depletion tracking, and hardware-register isolation against `GeonmiVleoRecoveryCore.hpp`.
 * **Footprint:** **4,240 Bytes** (`Text: 4240 B | Data: 620 B | BSS: 20 B`), Zero-Heap C++17 (DO-178C).
 * **Scenario Execution:**
