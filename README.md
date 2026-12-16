@@ -23,6 +23,8 @@ GEONMI-VLEO is a highly proprietary, zero-heap, deterministic C++17 software fra
 ---
 ## Automated 500Hz SIL Verification & Physical Endurance Audits
 
+Attached here are screenshots of a live test run executed via GitHub Actions — GEONMI VLEO (Zero-Heap C++17, ASan + UBSan verified).
+
 ### 1. Cosmic Radiation & SEU Fault-Injection Audit (Report ID: GEONMI-VLEO-RAD-52)
 
 - **SIL Scope:** Simulated **500,000 orbital cycles** featuring periodic solar flares and **2,000 live-memory bit-flips (SEU)** verified with AddressSanitizer (ASan) and UndefinedBehaviorSanitizer (UBSan).
