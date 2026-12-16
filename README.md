@@ -29,11 +29,11 @@ GEONMI-VLEO is a highly proprietary, zero-heap, deterministic C++17 software fra
 - **Clean Footprint:** **6,692 Bytes** (Text: 6088 B | Data: 596 B | BSS: 8 B), pure Zero-Heap C++17 (0 dynamic allocations).
 - **Result:** **GENUINE PASS** — Withstood all 2,000 bit-flip corruptions without crashes or undefined behavior, preserving non-negative Cerium telemetry (`0.0000 um` across 478,641 register writes).
 -
----
-<img width="720" height="1017" alt="Screenshot_٢٠٢٦١٢١٦-٠١١٣٠٨_Chrome" src="https://github.com/user-attachments/assets/9cfdeb89-aa25-4ac6-9e24-52237bf16c82" />
+----
 
+<img width="720" height="1256" alt="Screenshot_٢٠٢٦١٢١٦-٠٤٤٣٠٣_Chrome" src="https://github.com/user-attachments/assets/02faad47-82af-4fa4-a208-6048aac7a92c" />
 
----
+----
 
 ### 2. Reverse & Adversarial Stress Audit ( Report ID: GEONMI-VLEO-REV-47 )
 
