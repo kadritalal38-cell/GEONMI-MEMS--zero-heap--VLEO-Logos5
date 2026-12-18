@@ -112,7 +112,7 @@ Audit SHA-256 Certificate: 0a6fb61183cb7d9b537c41e066953dd67e9b8b0a98b927a1a5a4a
 
 ---
 
-## Automated SIL Verification & Deterministic Core Audit
+### 7.Automated SIL Verification & Deterministic Core Audit
 
 To validate architectural integrity while preserving strict intellectual property confidentiality, the proprietary physics equilibrium core undergoes automated **Software-In-the-Loop (SIL) Build & Static Memory Verification** within an isolated CI/CD pipeline.
 
