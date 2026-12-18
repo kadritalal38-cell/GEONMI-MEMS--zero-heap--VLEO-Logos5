@@ -46,7 +46,7 @@ Audit SHA-256 Certificate: 0a6fb61183cb7d9b537c41e066953dd67e9b8b0a98b927a1a5a4a
 * **Verification Scope:** Automated 5-gate verification covering **NASA SWE-135** (Clang Static Code Analysis), **ECSS-E-ST-10-04C / NASA-HDBK-4002A** (Atomic Oxygen erosion & ESD protection), **ECSS-Q-ST-80C** (2,000 SEU bit-flips & FDIR latch recovery), and **NASA Power of Ten / MISRA C++**.
 * **Result:** **CERTIFIED PASS (`ALL 5 AEROSPACE VERIFICATION GATES VERIFIED`)**.
 * **Certificate SHA-256 Checksum:** `59ba85e195ddba2e5ecd08bd70f139c147a761239ffce5f5dd0ac042073c1129`
-*
+
 
 
 ---
