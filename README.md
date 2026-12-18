@@ -26,7 +26,7 @@ GEONMI-VLEO is a highly proprietary, zero-heap, deterministic C++17 software fra
 
 Attached here are screenshots of a live test run executed via GitHub Actions — GEONMI VLEO (Zero-Heap C++17, ASan + UBSan verified).
 
-### 1. Stress and Adversarial Auditing Beyond the Baseline (GEONMI-VLEO-BEYOND-NASA-124)
+## 1. Stress and Adversarial Auditing Beyond the Baseline (GEONMI-VLEO-BEYOND-NASA-124)
 
 Verification Scope: Software-in-the-Loop (SIL) benchmarking against NASA NPR 7150.2D (Class A), NASA-STD-8739.8, NASA’s "Power of Ten" rules, and ECSS-Q-ST-80C.
 
