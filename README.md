@@ -126,10 +126,6 @@ To validate architectural integrity while preserving strict intellectual propert
 > ![Official VLEO Physics Equilibrium Core Report]
 ---
 
-<img width="720" height="1134" alt="IMG-20261212-WA0010" src="https://github.com/user-attachments/assets/7ae00152-17c8-407d-bfb5-c5b700213b8b" />
----
-
-
 <img width="720" height="1220" alt="IMG-20261212-WA0011" src="https://github.com/user-attachments/assets/c4e512bb-16b9-4c2e-9b4d-b720197abec9" />
 
 
