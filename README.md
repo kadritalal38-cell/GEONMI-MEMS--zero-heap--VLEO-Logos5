@@ -129,7 +129,7 @@ Audit SHA-256 Certificate: 0a6fb61183cb7d9b537c41e066953dd67e9b8b0a98b927a1a5a4a
 ## Independent Research, Intellectual Property & NDA Notice
 * **Independent Effort:** This project is an independent, self-funded individual research and engineering initiative by **Mohamed Talal Kadri**, not affiliated with, sponsored by, or endorsed by any external corporation, government agency, or space organization (including NASA or ESA).
 * **Closed-Source Core & NDA:** To protect proprietary algorithms and core intellectual property, the underlying C++17 flight kernel (`GEONMI-MEMS-Logos-005.hpp`) is hosted separately in a **private, closed-source repository** subject to a strict **Non-Disclosure Agreement (NDA)** for qualified technical evaluation and commercial licensing.
-* **Technical Inquiries & Commercial Partnerships:** `kadritalal38@gmail.com`
+* **Technical Inquiries & Commercial Partnerships: Kadritalal38@gmail.com 
 * **Civilian & Commercial Use Only:** Intended exclusively for peaceful scientific, civilian, and commercial orbital applications in strict compliance with international space law.
 * **Copyright:** © 2026 **Mohamed Talal Kadri**. All Rights Reserved.
 *
