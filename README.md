@@ -125,6 +125,9 @@ Audit SHA-256 Certificate: 0a6fb61183cb7d9b537c41e066953dd67e9b8b0a98b927a1a5a4a
 * **Architectural Guarantee:** 100% Zero-Heap (`0` dynamic allocations), deterministic execution, and MISRA C++ / NASA Power of Ten compliance.
 
 ---
+### My article on Dev is available at this link: https://dev.to/kadritalal38/beyond-nasa-sil-audit-geonmi-mems-zero-heap-vleo-logos-5-survives-5000000-adversarial-mutations-1f9h
+
+---
 
 ## Independent Research, Intellectual Property & NDA Notice
 * **Independent Effort:** This project is an independent, self-funded individual research and engineering initiative by **Mohamed Talal Kadri**, not affiliated with, sponsored by, or endorsed by any external corporation, government agency, or space organization (including NASA or ESA).
